@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Pager alert at 02:57: FestErrorsHigh</title>
+  <desc id="d">Phone lock-screen pager notification at Saturday 02:57: FIRING, FestErrorsHigh — More than 5% of line-up requests are failing. Runbook: Roll back first, then find the cause.</desc>
+  <!-- Phone notification card on night-mode lock screen -->
+  <rect width="900" height="310" rx="28" fill="#1b1033" stroke="#b3261e" stroke-width="4"/>
+  <!-- Top status bar -->
+  <text x="40" y="54" font-size="24" font-weight="700" fill="#cfc6e6">SATURDAY · 02:57</text>
+  <rect x="688" y="24" width="172" height="40" rx="20" fill="#b3261e"/>
+  <text x="774" y="52" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">FIRING · P1</text>
+  <!-- Divider -->
+  <line x1="40" y1="78" x2="860" y2="78" stroke="#3b1f6b" stroke-width="2"/>
+  <!-- Pager icon badge -->
+  <rect x="40" y="102" width="68" height="68" rx="16" fill="#b3261e"/>
+  <text x="74" y="148" text-anchor="middle" font-size="36" font-weight="700" fill="#ffffff">!</text>
+  <!-- Alert title & body -->
+  <text x="128" y="132" font-size="22" font-weight="700" fill="#ffe3b0">PAGER · ON-CALL</text>
+  <text x="128" y="168" font-size="34" font-weight="700" fill="#ffffff">FestErrorsHigh</text>
+  <text x="40" y="222" font-size="28" fill="#f6f1ff">More than 5% of line-up requests are failing.</text>
+  <!-- Runbook strip -->
+  <rect x="40" y="244" width="820" height="44" rx="10" fill="#33245a"/>
+  <text x="60" y="274" font-size="22" font-weight="700" fill="#ffe3b0">Runbook: Roll back first, then find the cause.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360" role="img" aria-labelledby="t d" font-family="'Atkinson Hyperlegible','Inter','Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <title id="t">Deploy and roll back by changing one tag, saving the logs first</title>
+  <desc id="d">Three containers in a row. Left: image hollowmere-app 1.0, healthy, marked with a tick and the word OK. An arrow labelled deploy, change the tag, leads to the middle: image hollowmere-app 1.1, failing for VIP wristbands, marked with a cross and a dashed red border. From the middle container an arrow labelled step 1, save the logs, goes down to a document called incident.log. Then an arrow labelled step 2, roll back, leads to the right: hollowmere-app 1.0 again, healthy, with a tick and OK. A note under the middle container says that when the container is replaced, its logs go with it.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+  </defs>
+  <g text-anchor="middle">
+    <rect x="20" y="50" width="290" height="130" rx="12" fill="#eaf4f4" stroke="#0b6668" stroke-width="4"/>
+    <text x="165" y="96" font-size="24" font-family="Menlo,Consolas,monospace" fill="#14213d">hollowmere-app:1.0</text>
+    <text x="165" y="146" font-size="28" font-weight="700" fill="#14213d">✓ OK · healthy</text>
+
+    <rect x="405" y="50" width="290" height="130" rx="12" fill="#ffffff" stroke="#b3261e" stroke-width="5" stroke-dasharray="12 7"/>
+    <text x="550" y="96" font-size="24" font-family="Menlo,Consolas,monospace" fill="#14213d">hollowmere-app:1.1</text>
+    <text x="550" y="146" font-size="28" font-weight="700" fill="#b3261e">✗ FAILING · VIPs</text>
+
+    <rect x="790" y="50" width="290" height="130" rx="12" fill="#eaf4f4" stroke="#0b6668" stroke-width="4"/>
+    <text x="935" y="96" font-size="24" font-family="Menlo,Consolas,monospace" fill="#14213d">hollowmere-app:1.0</text>
+    <text x="935" y="146" font-size="28" font-weight="700" fill="#14213d">✓ OK · healthy</text>
+
+    <line x1="312" y1="115" x2="400" y2="115" stroke="#14213d" stroke-width="3" marker-end="url(#a)"/>
+    <text x="357" y="34" font-size="24" font-weight="700" fill="#14213d">deploy</text>
+    <line x1="697" y1="115" x2="785" y2="115" stroke="#14213d" stroke-width="3" marker-end="url(#a)"/>
+    <text x="742" y="34" font-size="24" font-weight="700" fill="#14213d">2. roll back</text>
+
+    <line x1="550" y1="182" x2="550" y2="242" stroke="#14213d" stroke-width="3" marker-end="url(#a)"/>
+    <text x="425" y="222" font-size="24" font-weight="700" fill="#14213d">1. save the logs</text>
+    <path d="M490 246 h110 l22 22 v78 h-132 z" fill="#fff4de" stroke="#14213d" stroke-width="3"/>
+    <text x="556" y="304" font-size="24" font-family="Menlo,Consolas,monospace" fill="#14213d">.log</text>
+    <text x="840" y="270" font-size="24" fill="#1f2933">Replace the container</text>
+    <text x="840" y="304" font-size="24" fill="#1f2933">and its logs go with it</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 330" width="1100" height="330" role="img" aria-labelledby="t d" font-family="'Atkinson Hyperlegible','Inter','Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <title id="t">The FestErrorsHigh alert: inactive, pending, firing, inactive</title>
+  <desc id="d">A timeline of the alert's state from left to right, measured in rehearsal on 18 November 2026 with 40 pretend phones. Release 1.1 is deployed at 0 seconds while the alert is inactive. About 20 seconds later more than 5% of line-up requests are failing and the alert turns pending: Prometheus waits to see whether it lasts. At about 81 seconds it has lasted a whole minute and the alert is firing: the on-call phone rings. We roll back to 1.0 while it fires. About 51 seconds after the rollback the error share is back under 5% and the alert is inactive again. Each state is written as a word in its box; pending has a dashed border and firing is a solid dark red box with white text.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+  </defs>
+  <g text-anchor="middle">
+    <!-- events above -->
+    <text x="125" y="32" font-size="24" font-weight="700" fill="#14213d">deploy 1.1</text>
+    <line x1="125" y1="44" x2="125" y2="98" stroke="#14213d" stroke-width="3" marker-end="url(#a)"/>
+    <text x="655" y="32" font-size="24" font-weight="700" fill="#14213d">roll back to 1.0</text>
+    <line x1="655" y1="44" x2="655" y2="98" stroke="#14213d" stroke-width="3" marker-end="url(#a)"/>
+
+    <!-- states -->
+    <rect x="20" y="104" width="230" height="100" rx="10" fill="#eaf4f4" stroke="#14213d" stroke-width="3"/>
+    <text x="135" y="148" font-size="30" font-weight="700" fill="#14213d">inactive</text>
+    <text x="135" y="184" font-size="24" fill="#1f2933">all quiet</text>
+
+    <rect x="250" y="104" width="200" height="100" rx="10" fill="#fff4de" stroke="#14213d" stroke-width="4" stroke-dasharray="10 6"/>
+    <text x="350" y="148" font-size="30" font-weight="700" fill="#14213d">pending</text>
+    <text x="350" y="184" font-size="24" fill="#1f2933">will it last?</text>
+
+    <rect x="450" y="104" width="420" height="100" rx="10" fill="#b3261e"/>
+    <text x="660" y="148" font-size="30" font-weight="700" fill="#ffffff">FIRING</text>
+    <text x="660" y="184" font-size="24" fill="#ffffff">the on-call phone rings</text>
+
+    <rect x="870" y="104" width="210" height="100" rx="10" fill="#eaf4f4" stroke="#14213d" stroke-width="3"/>
+    <text x="975" y="148" font-size="30" font-weight="700" fill="#14213d">inactive</text>
+    <text x="975" y="184" font-size="24" fill="#1f2933">restored</text>
+
+    <!-- times below -->
+    <g stroke="#14213d" stroke-width="3">
+      <line x1="250" y1="204" x2="250" y2="228"/>
+      <line x1="450" y1="204" x2="450" y2="228"/>
+      <line x1="870" y1="204" x2="870" y2="228"/>
+    </g>
+    <text x="250" y="260" font-size="26" font-weight="700" fill="#14213d">≈ 20 s</text>
+    <text x="250" y="294" font-size="24" fill="#1f2933">over 5% failing</text>
+    <text x="450" y="260" font-size="26" font-weight="700" fill="#14213d">≈ 81 s</text>
+    <text x="450" y="294" font-size="24" fill="#1f2933">a whole minute</text>
+    <text x="870" y="260" font-size="26" font-weight="700" fill="#14213d">≈ 51 s after rollback</text>
+    <text x="870" y="294" font-size="24" fill="#1f2933">back under 5%</text>
+  </g>
+</svg>

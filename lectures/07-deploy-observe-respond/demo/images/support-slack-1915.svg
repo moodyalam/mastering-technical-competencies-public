@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Slack #fest-ops dry-run message from Festival Support at 19:15</title>
+  <desc id="d">Slack message in #fest-ops from Festival Support on Friday at 19:15: "🧪 Pre-gates dry-run: VIP wristband 103 (Alex Vibe) just checked the line-up. Can on-call spot them in the logs while everything is green?"</desc>
+  <!-- Slack card -->
+  <rect width="900" height="250" rx="20" fill="#ffffff" stroke="#4a154b" stroke-width="4"/>
+  <!-- Slack channel top bar -->
+  <path d="M 20 0 H 880 Q 900 0 900 20 V 58 H 0 V 20 Q 0 0 20 0 Z" fill="#4a154b"/>
+  <text x="32" y="38" font-size="24" font-weight="700" fill="#ffffff"># fest-ops</text>
+  <text x="868" y="38" text-anchor="end" font-size="20" fill="#e9e3f5">Hollowmere Slack · Friday</text>
+  <!-- Message row -->
+  <rect x="32" y="84" width="56" height="56" rx="12" fill="#0b6668"/>
+  <text x="60" y="121" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">FS</text>
+  <text x="108" y="110" font-size="26" font-weight="700" fill="#14213d">🎧 Festival Support</text>
+  <text x="366" y="110" font-size="22" fill="#4a5563">19:15</text>
+  <text x="108" y="152" font-size="24" fill="#1f2933">🧪 Pre-gates dry-run: VIP wristband 103 (Alex Vibe) just checked</text>
+  <text x="108" y="186" font-size="25" fill="#1f2933">the line-up. Can on-call spot them in the logs while 1.0 is green?</text>
+  <text x="108" y="224" font-size="21" fill="#4a5563">If someone hits an error later, all we get is a wristband &amp; reference ID.</text>
+</svg>

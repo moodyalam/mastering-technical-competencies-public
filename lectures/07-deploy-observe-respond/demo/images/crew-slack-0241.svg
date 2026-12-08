@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 355" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Slack #fest-ops crew chat at 02:41 before release 1.1</title>
+  <desc id="d">Slack conversation in #fest-ops on Saturday at 02:41. Riya: VIP backstage sets done — PR merged, CI is green. Kofi: Freeze is at 06:00 and VIP gates open at 08:00. Shipping now while it's quiet. Sam Panic: legends — sponsors will love it.</desc>
+  <!-- Slack card -->
+  <rect width="900" height="355" rx="20" fill="#ffffff" stroke="#4a154b" stroke-width="4"/>
+  <!-- Slack channel top bar -->
+  <path d="M 20 0 H 880 Q 900 0 900 20 V 58 H 0 V 20 Q 0 0 20 0 Z" fill="#4a154b"/>
+  <text x="32" y="38" font-size="24" font-weight="700" fill="#ffffff"># fest-ops</text>
+  <text x="868" y="38" text-anchor="end" font-size="20" fill="#e9e3f5">Hollowmere Slack · Saturday</text>
+  <!-- Riya -->
+  <rect x="32" y="82" width="52" height="52" rx="12" fill="#3b1f6b"/>
+  <text x="58" y="117" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">R</text>
+  <text x="104" y="106" font-size="25" font-weight="700" fill="#14213d">Riya</text>
+  <text x="170" y="106" font-size="21" fill="#4a5563">02:41</text>
+  <text x="104" y="140" font-size="25" fill="#1f2933">VIP backstage sets done — PR merged, CI is green</text>
+  <rect x="692" y="116" width="84" height="30" rx="8" fill="#1b5e20"/>
+  <text x="734" y="138" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">PASS</text>
+  <!-- Kofi -->
+  <rect x="32" y="168" width="52" height="52" rx="12" fill="#14213d"/>
+  <text x="58" y="203" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">K</text>
+  <text x="104" y="192" font-size="25" font-weight="700" fill="#14213d">Kofi</text>
+  <text x="166" y="192" font-size="21" fill="#4a5563">02:42</text>
+  <text x="104" y="226" font-size="25" fill="#1f2933">Freeze is at 06:00 and VIP gates open at 08:00.</text>
+  <text x="104" y="258" font-size="25" fill="#1f2933">Shipping now while it's quiet.</text>
+  <!-- Sam Panic -->
+  <rect x="32" y="280" width="52" height="52" rx="12" fill="#0b6668"/>
+  <text x="58" y="315" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">SP</text>
+  <text x="104" y="304" font-size="25" font-weight="700" fill="#14213d">Sam Panic</text>
+  <text x="242" y="304" font-size="21" fill="#4a5563">02:43</text>
+  <text x="104" y="336" font-size="25" fill="#1f2933">legends — sponsors will love it</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Slack #fest-ops message from Festival Support at 02:59</title>
+  <desc id="d">Slack message in #fest-ops from Festival Support on Saturday at 02:59: "🚨 Alex Vibe (wristband 103, VIP) just posted: Sorry, something went wrong. Reference: 4f2a91c0. Where do I even type that?! 😰"</desc>
+  <!-- Slack card -->
+  <rect width="900" height="250" rx="20" fill="#ffffff" stroke="#4a154b" stroke-width="4"/>
+  <!-- Slack channel top bar -->
+  <path d="M 20 0 H 880 Q 900 0 900 20 V 58 H 0 V 20 Q 0 0 20 0 Z" fill="#4a154b"/>
+  <text x="32" y="38" font-size="24" font-weight="700" fill="#ffffff"># fest-ops</text>
+  <text x="868" y="38" text-anchor="end" font-size="20" fill="#e9e3f5">Hollowmere Slack · Saturday</text>
+  <!-- Message row -->
+  <rect x="32" y="84" width="56" height="56" rx="12" fill="#b3261e"/>
+  <text x="60" y="121" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">FS</text>
+  <text x="108" y="110" font-size="26" font-weight="700" fill="#14213d">🎧 Festival Support</text>
+  <text x="366" y="110" font-size="22" fill="#4a5563">02:59</text>
+  <text x="108" y="152" font-size="25" fill="#1f2933">🚨 Alex Vibe (wristband 103, VIP) just posted:</text>
+  <rect x="108" y="168" width="752" height="40" rx="8" fill="#f1f3f5"/>
+  <text x="124" y="196" font-size="23" font-family="Menlo, Consolas, monospace" fill="#14213d">"Sorry, something went wrong. Reference: 4f2a91c0."</text>
+  <text x="108" y="236" font-size="24" font-weight="700" fill="#1f2933">Where do I even type that?! 😰</text>
+</svg>

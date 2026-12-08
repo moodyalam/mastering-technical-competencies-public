@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Alex Vibe's post at 02:58 with Hollowmere error screenshot</title>
+  <desc id="d">Social media post from Alex Vibe (@alexvibes, Self-Proclaimed VIP Influencer, 14 followers, 12 bots) at 02:58 saying "paid for VIP and the app won't even load 😤 Worst Festival ever 💀", with an embedded dark-mode Hollowmere Festival app screenshot showing wristband 103 VIP and red error box: "Sorry, something went wrong. Reference: 4f2a91c0. Show this to festival support."</desc>
+  <!-- Social post outer card -->
+  <rect width="900" height="540" rx="24" fill="#ffffff" stroke="#3b1f6b" stroke-width="4"/>
+  <!-- Avatar + author header -->
+  <circle cx="72" cy="68" r="36" fill="#3b1f6b"/>
+  <text x="72" y="80" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">AV</text>
+  <text x="128" y="58" font-size="28" font-weight="700" fill="#1b1033">Alex Vibe</text>
+  <text x="278" y="58" font-size="24" fill="#4a5563">@alexvibes · 02:58</text>
+  <text x="128" y="92" font-size="21" fill="#4a5563">Self-Proclaimed VIP Influencer · 14 Followers (12 Are Bots)</text>
+  <!-- Post body -->
+  <text x="40" y="148" font-size="24" fill="#1f2933">paid for VIP and the app won't even load 😤 Worst Festival ever 💀</text>
+  <!-- Embedded Hollowmere dark-mode app screenshot -->
+  <rect x="40" y="174" width="820" height="334" rx="18" fill="#0b0716" stroke="#3b1f6b" stroke-width="3"/>
+  <!-- Mini app top bar -->
+  <text x="70" y="218" font-size="26" font-weight="800" fill="#ffb547" letter-spacing="1">HOLLOWMERE: NIGHT SHIFT</text>
+  <rect x="756" y="190" width="76" height="36" rx="18" fill="#23193d" stroke="#5b4b8a" stroke-width="2"/>
+  <text x="794" y="215" text-anchor="middle" font-size="20" font-family="Menlo, Consolas, monospace" fill="#f6f1ff">v1.1</text>
+  <!-- Mini VIP wristband strip -->
+  <rect x="70" y="238" width="760" height="52" rx="12" fill="#f2c14e"/>
+  <text x="92" y="272" font-size="24" font-weight="800" fill="#10091c">WRISTBAND  № 103</text>
+  <rect x="734" y="248" width="76" height="32" rx="16" fill="#10091c"/>
+  <text x="772" y="271" text-anchor="middle" font-size="18" font-weight="800" fill="#f6f1ff">VIP</text>
+  <!-- Mini red error box (.sorry) -->
+  <rect x="70" y="308" width="760" height="176" rx="14" fill="#25111c" stroke="#ff6b6b" stroke-width="3"/>
+  <text x="96" y="348" font-size="28" font-weight="700" fill="#f6f1ff">Sorry, something went wrong.</text>
+  <text x="96" y="382" font-size="20" fill="#c3b8e0">Reference</text>
+  <rect x="96" y="394" width="212" height="46" rx="8" fill="#000000"/>
+  <text x="202" y="427" text-anchor="middle" font-size="28" font-weight="700" font-family="Menlo, Consolas, monospace" fill="#f6f1ff">4f2a91c0</text>
+  <text x="96" y="468" font-size="20" fill="#c3b8e0">Show this to festival support. The page keeps trying by itself.</text>
+</svg>

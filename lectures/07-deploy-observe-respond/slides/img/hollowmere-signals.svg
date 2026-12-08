@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" role="img" aria-labelledby="t d" font-family="'Atkinson Hyperlegible','Inter','Segoe UI','Helvetica Neue',Arial,sans-serif">
+  <title id="t">What we build around the running Hollowmere line-up app</title>
+  <desc id="d">The Hollowmere line-up app, running in Docker, sits in the middle. Around it are the five things today adds. Above it, a health check asks: is it alive? (Step 2). Top left, logs say what happened (Step 3). Top right, metrics say how much (Step 4). Below the metrics, an alert says when to look (Steps 4 and 5). Bottom left, a rollback stops the harm (Step 5), drawn as an arrow back into the service. Below the service, a post-mortem stops it happening again (Step 6).</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#14213d"/></marker>
+  </defs>
+  <g stroke="#14213d" stroke-width="3" fill="none" marker-end="url(#a)">
+    <line x1="550" y1="160" x2="550" y2="128"/>
+    <line x1="420" y1="180" x2="352" y2="120"/>
+    <line x1="680" y1="180" x2="748" y2="120"/>
+    <line x1="915" y1="132" x2="915" y2="296"/>
+    <line x1="352" y1="320" x2="420" y2="262"/>
+  </g>
+  <line x1="550" y1="280" x2="550" y2="318" stroke="#14213d" stroke-width="3" stroke-dasharray="8 6"/>
+  <g text-anchor="middle">
+    <rect x="400" y="160" width="300" height="120" rx="14" fill="#14213d"/>
+    <text x="550" y="208" font-size="30" font-weight="700" fill="#ffffff">the line-up app</text>
+    <text x="550" y="246" font-size="24" fill="#ffffff">running in Docker</text>
+
+    <rect x="410" y="18" width="280" height="110" rx="12" fill="#eaf4f4" stroke="#14213d" stroke-width="3"/>
+    <text x="550" y="60" font-size="30" font-weight="700" fill="#14213d">health check</text>
+    <text x="550" y="98" font-size="24" fill="#1f2933">is it alive? · Step 2</text>
+
+    <rect x="20" y="18" width="330" height="110" rx="12" fill="#eaf4f4" stroke="#14213d" stroke-width="3"/>
+    <text x="185" y="60" font-size="30" font-weight="700" fill="#14213d">logs</text>
+    <text x="185" y="98" font-size="24" fill="#1f2933">what happened · Step 3</text>
+
+    <rect x="750" y="18" width="330" height="110" rx="12" fill="#eaf4f4" stroke="#14213d" stroke-width="3"/>
+    <text x="915" y="60" font-size="30" font-weight="700" fill="#14213d">metrics</text>
+    <text x="915" y="98" font-size="24" fill="#1f2933">how much · Step 4</text>
+
+    <rect x="750" y="300" width="330" height="110" rx="12" fill="#fff4de" stroke="#14213d" stroke-width="4" stroke-dasharray="10 6"/>
+    <text x="915" y="342" font-size="30" font-weight="700" fill="#14213d">alert</text>
+    <text x="915" y="380" font-size="24" fill="#1f2933">when to look · Steps 4-5</text>
+
+    <rect x="20" y="300" width="330" height="110" rx="12" fill="#0b6668"/>
+    <text x="185" y="342" font-size="30" font-weight="700" fill="#ffffff">rollback</text>
+    <text x="185" y="380" font-size="24" fill="#ffffff">stop the harm · Step 5</text>
+
+    <rect x="400" y="320" width="300" height="110" rx="12" fill="#fff4de" stroke="#14213d" stroke-width="3"/>
+    <text x="550" y="362" font-size="30" font-weight="700" fill="#14213d">post-mortem</text>
+    <text x="550" y="400" font-size="24" fill="#1f2933">never again · Step 6</text>
+  </g>
+</svg>

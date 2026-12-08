@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Sam Panic's text message at 03:01</title>
+  <desc id="d">SMS text message from Sam Panic (Festival Director, Chief "Is It Fixed Yet?" Officer) at 03:01: "IS IT FIXED YET?!?! 😱🔥 SPONSORS SEE THIS AT 8!! CALL ME!! 🚨".</desc>
+  <rect width="900" height="270" rx="24" fill="#ffffff" stroke="#0b6668" stroke-width="4"/>
+  <!-- Header -->
+  <circle cx="68" cy="58" r="28" fill="#0b6668"/>
+  <text x="68" y="68" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">SP</text>
+  <text x="112" y="52" font-size="28" font-weight="700" fill="#14213d">Sam Panic</text>
+  <text x="860" y="52" text-anchor="end" font-size="24" fill="#4a5563">SMS · 03:01</text>
+  <text x="112" y="84" font-size="21" fill="#4a5563">Festival Director · Chief "Is It Fixed Yet?" Officer</text>
+  <!-- Incoming SMS bubble -->
+  <rect x="40" y="110" width="760" height="126" rx="26" fill="#0b6668"/>
+  <text x="72" y="160" font-size="32" font-weight="700" fill="#ffffff">IS IT FIXED YET?!?! 😱🔥</text>
+  <text x="72" y="206" font-size="30" fill="#ffffff">SPONSORS SEE THIS AT 8!! CALL ME!! 🚨</text>
+</svg>
